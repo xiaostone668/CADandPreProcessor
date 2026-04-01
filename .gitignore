@@ -1,0 +1,16 @@
+# Build outputs
+build/
+
+# IDE
+.vs/
+*.user
+*.suo
+*.vcxproj*
+*.opensdf
+*.sdf
+*.ipch
+
+# OS
+Thumbs.db
+Desktop.ini
+
